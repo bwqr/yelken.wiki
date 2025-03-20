@@ -3,4 +3,4 @@ Welcome to Yelken documentation. Yelken is at its early stage where most of its 
 As the internals start settling down, this part should be filled with more information.
 
 ## Getting Started
-To start with Yelken. It is best to check [examples](examples) located at the repository.
+To start with Yelken. It is best to check [examples](https://github.com/bwqr/yelken/tree/main/examples) folder located at the repository.
