@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to Yelken documentation. Yelken is at its early stage where most of its documentation is missing. This is partly due to heavy development that changes its internal constantly.
+Welcome to Yelken documentation. Yelken is in its early stages where most of its documentation is missing. This is partly due to heavy development that changes its internal constantly.
 As the internals start settling down, this part should be filled with more information.
 
 ## Getting Started
